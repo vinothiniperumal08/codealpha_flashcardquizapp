@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flashcard Quiz App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="app">
+    <header>
+      <h1>📚 Flashcard Quiz</h1>
+      <p>Learn something new every day!</p>
+    </header>
+
+    <div class="progress-info">
+      <span id="cardNumber">Card 1 of 5</span>
+      <span id="progressText">20% completed</span>
+    </div>
+
+    <div class="progress-bar">
+      <div id="progressFill"></div>
+    </div>
+
+    <section class="flashcard">
+      <span id="cardLabel">QUESTION</span>
+      <h2 id="cardContent">What is HTML?</h2>
+      <p id="cardHint">Think and try to answer!</p>
+    </section>
+
+    <button id="showAnswer" class="answer-btn">
+      Show Answer
+    </button>
+
+    <div class="navigation">
+      <button id="previousBtn">← Previous</button>
+      <button id="nextBtn">Next →</button>
+    </div>
+
+    <div class="actions">
+      <button id="addBtn">＋ Add</button>
+      <button id="editBtn">✎ Edit</button>
+      <button id="deleteBtn">🗑 Delete</button>
+    </div>
+
+    <p class="footer">Made with ❤️ for learning</p>
+  </div>
+
+  <!-- Add/Edit form -->
+  <div id="modal" class="modal hidden">
+    <div class="modal-content">
+      <h2 id="modalTitle">Add Flashcard</h2>
+
+      <label for="questionInput">Question</label>
+      <textarea id="questionInput"
+        placeholder="Enter your question"></textarea>
+
+      <label for="answerInput">Answer</label>
+      <textarea id="answerInput"
+        placeholder="Enter your answer"></textarea>
+
+      <div class="modal-actions">
+        <button id="saveBtn">Save</button>
+        <button id="cancelBtn">Cancel</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
